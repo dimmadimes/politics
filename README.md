@@ -1,0 +1,2 @@
+# politics
+pretty stupid imo
